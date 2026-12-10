@@ -50,7 +50,7 @@ cargo run --release -p gameroy-native
 ### WebAssembly
 
 You can also build for WebAssembly, and run the emulator on the web. Using
-[web-pack](https://rustwasm.github.io/wasm-pack/), run the following command:
+[web-pack](https://drager.github.io/wasm-pack/), run the following command:
 
 ```shell
 cd wasm
